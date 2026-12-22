@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/alirazapu/apitester-desktop/security/advisories/new
+    about: Please do not post security problems as public issues.
+  - name: User guide
+    url: https://github.com/alirazapu/apitester-desktop/blob/main/docs/USER-GUIDE.md
+    about: How each feature works, and troubleshooting.
