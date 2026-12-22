@@ -1,5 +1,7 @@
 # Changelog
 
+Changes to API Tester by Ali Raza ([alirazapu](https://github.com/alirazapu)), newest first.
+
 ## 2.0.1 - 2026-12-22
 
 **Easier to find: adding and editing environments**

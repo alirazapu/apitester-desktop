@@ -1,6 +1,6 @@
 # Third-party notices
 
-API Tester is built on the open-source software listed below. Each component is used under its own license;
+API Tester, by Ali Raza (alirazapu), is built on the open-source software listed below. Each component is used under its own license;
 those licenses, not the API Tester license, apply to that component. The full license texts are installed with
 the app: `LICENSE.electron.txt` and `LICENSES.chromium.html` in the install folder, and each package's license
 file inside `resources\app.asar`.

@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in API Tester.
+Thanks for your interest in API Tester. It is made and maintained by Ali Raza ([alirazapu](https://github.com/alirazapu)).
 
 ## Bug reports and ideas: welcome
 

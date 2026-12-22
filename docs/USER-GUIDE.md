@@ -1,6 +1,6 @@
 # API Tester user guide
 
-This guide covers API Tester 2.0.1 for Windows. New to the app? Start with the [Quick start](../README.md#quick-start) in the README.
+This guide covers API Tester 2.0.1 for Windows, made by Ali Raza ([alirazapu](https://github.com/alirazapu)). New to the app? Start with the [Quick start](../README.md#quick-start) in the README.
 
 **Contents:** [The window](#the-window) · [Requests](#requests) · [Responses](#responses) · [Collections and folders](#collections-and-folders) · [Variables and environments](#variables-and-environments) · [Authorization](#authorization) · [Scripts and tests](#scripts-and-tests) · [Collection Runner](#collection-runner) · [Import and export](#import-and-export) · [Code snippets](#code-snippets) · [WebSocket](#websocket-requests) · [Cookies, history and console](#cookies-history-and-console) · [Settings](#settings) · [Data and backups](#data-and-backups) · [Troubleshooting](#troubleshooting)
 

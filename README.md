@@ -1,5 +1,7 @@
 # API Tester
 
+*By Ali Raza ([@alirazapu](https://github.com/alirazapu))*
+
 **A free, offline API client for Windows.** Build and send HTTP requests, organise them in collections, switch between environments, write tests and run whole collections, all on your own PC. It works like Postman, without an account, cloud sync or telemetry.
 
 ![API Tester main window](docs/images/main-window.png)
@@ -85,6 +87,6 @@ Each feature is explained in the [User guide](docs/USER-GUIDE.md).
 
 ## License
 
-API Tester is **free to download, install and use**, at home or at work. You may share the unmodified installer or a link to this page. You may **not** modify the code, reuse it in other projects, redistribute changed versions or sell it. See [LICENSE.txt](LICENSE.txt) for the full terms.
+API Tester is made by Ali Raza ([alirazapu](https://github.com/alirazapu)). It is **free to download, install and use**, at home or at work. You may share the unmodified installer or a link to this page. You may **not** modify the code, reuse it in other projects, redistribute changed versions or sell it. See [LICENSE.txt](LICENSE.txt) for the full terms.
 
 It is built with Electron and other open-source components, which keep their own licenses; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

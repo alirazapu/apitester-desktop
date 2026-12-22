@@ -6,7 +6,7 @@ Only the [latest release](https://github.com/alirazapu/apitester-desktop/release
 
 ## Reporting a vulnerability
 
-Please **do not** open a public issue for a security problem. Report it privately instead:
+Please **do not** open a public issue for a security problem. Report it privately to the maintainer, Ali Raza ([alirazapu](https://github.com/alirazapu)), instead:
 **[Report a vulnerability](https://github.com/alirazapu/apitester-desktop/security/advisories/new)** (this repository's *Security* tab).
 
 Describe the problem, how to reproduce it, and what an attacker could do with it. You will get an answer as soon as possible, and credit in the release notes if you want it.
